@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Attributes\Fillable;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+
+#[Fillable(['name', 'description'])]
+class Filiere extends Model
+{
+    use HasFactory;
+
+    #[HasMany(Student::class)]
+    public function students(): HasMany{
+        return $this->hasMany(Student::class);
+    }
+}

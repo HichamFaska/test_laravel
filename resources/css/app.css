@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@plugin "daisyui";
+
+@layer base {
+    body {
+        background-color: white;
+        color: black;
+    }
+}
+
+@layer components {
+    .btn,
+    .input,
+    .select,
+    .textarea,
+    .card {
+        border: none;
+        box-shadow: none;
+    }
+}
